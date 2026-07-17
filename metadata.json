@@ -1,0 +1,6 @@
+{
+  "name": "Rowan Voice Assistant",
+  "description": "Rowan by Alignment AI — a voice-first personal intelligence assistant powered by a local-first system with a custom 3D WebGL organic voice visualizer.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
